@@ -39,7 +39,15 @@ Run:
 python scripts/run_analysis.py
 ```
 
-Bradford's database connection configuration must be available in that environment. To use a different database schema, adapt the source-data queries in `scripts/sql_backend.py`.
+Bradford's database connection configuration must be available in that environment. 
+
+## Prescription-name lookup
+
+The original analysis uses a project-specific database table, `dbo.medication_names_and_dmd_codes`, containing the specialist-formula names identified for this study. This lookup was compiled by the researcher, and the Bradford data team used it to extract matching prescription records.
+
+Future analyses may need to recreate the lookup table and request a corresponding data extract. The original public-data lookup files are included in `reference_data/`, but the analysis does not read them automatically.
+
+To use a different database schema, adapt the source-data queries in `scripts/sql_backend.py`.
 
 ## Finding results
 
