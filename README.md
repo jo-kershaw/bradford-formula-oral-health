@@ -46,7 +46,7 @@ A compatible SQL Server ODBC driver and authorised database connection configura
 
 The synthetic demonstration does not require database access and can be run using `requirements-dev.txt`.
 
-**Data security:** Database credentials, connection configuration containing secrets, and individual-level health records must not be committed to this repository.
+**Data security:** Database credentials, connection configuration and individual-level health records are not committed to this repository.
 
 ## Testing
 
